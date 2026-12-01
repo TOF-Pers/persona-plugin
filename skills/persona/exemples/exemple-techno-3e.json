@@ -1,0 +1,348 @@
+{
+  "titre": "La techno, de Détroit à Berlin — séance 1",
+  "classe": "3e · 55 min · éducation musicale",
+  "mode": "sequence",
+  "date": "2026-11-29",
+  "source": "exemple fictif (maquette)",
+  "personas": [
+    "ines-6e",
+    "nathan-6e",
+    "lucas-5e",
+    "leo-5e",
+    "hugo-4e",
+    "maelys-4e",
+    "clara-3e",
+    "jade-3e"
+  ],
+  "etapes": [
+    {
+      "titre": "Écoute d'un extrait",
+      "activite": "Écoute",
+      "modalite": "Classe entière, individuel",
+      "duree": "10 min",
+      "consigne": "« Écoutez l'extrait et notez dans l'ordre les instruments qui entrent. »",
+      "reactions": {
+        "ines-6e": {
+          "etat": "engage",
+          "pense": "Je note tout, dans l'ordre. Pourvu qu'on ne doive pas lire à voix haute.",
+          "fait": "Remplit sa fiche avec soin."
+        },
+        "nathan-6e": {
+          "etat": "decroche",
+          "pense": "Quatre minutes… c'est long. Le kick, je pourrais le taper.",
+          "fait": "Tapote la pulsation sur la table, de plus en plus fort."
+        },
+        "lucas-5e": {
+          "etat": "fragile",
+          "pense": "Ça ressemble à ce que j'écoute, en fait. Mais bon, faut écrire.",
+          "fait": "Note deux instruments, puis attend."
+        },
+        "leo-5e": {
+          "etat": "fragile",
+          "pense": "La nappe est entrée avant la basse ! Mais « nappe », ça s'écrit comment ?",
+          "fait": "Entend tout, écrit presque rien : la musique continue pendant qu'il cherche ses mots."
+        },
+        "hugo-4e": {
+          "etat": "engage",
+          "pense": "Ça, c'est une boucle de huit temps. J'en fais sur mon téléphone.",
+          "fait": "Écoute vraiment, sans rien noter."
+        },
+        "maelys-4e": {
+          "etat": "engage",
+          "pense": "Charleston à la neuvième mesure. Puis les claps. Puis la nappe.",
+          "fait": "Rend une liste précise et complète."
+        },
+        "clara-3e": {
+          "etat": "fragile",
+          "pense": "Pas de partition, pas de mélodie… je ne sais pas quoi en dire.",
+          "fait": "Note des termes de solfège qui ne collent pas à la musique."
+        },
+        "jade-3e": {
+          "etat": "decroche",
+          "pense": "Le synthé me fait penser à un film… attends, on doit noter quoi déjà ?",
+          "fait": "Regarde par la fenêtre ; sa fiche est vide à la fin."
+        }
+      },
+      "interactions": [
+        {
+          "de": "nathan-6e",
+          "vers": "ines-6e",
+          "type": "perturbe",
+          "texte": "Le tapotement de Nathan gêne Inès, qui perd le fil et se retourne."
+        }
+      ]
+    },
+    {
+      "titre": "Mise en commun",
+      "activite": "Échange",
+      "modalite": "Classe entière, oral spontané",
+      "duree": "8 min",
+      "consigne": "« Qui a repéré quelque chose ? »",
+      "reactions": {
+        "ines-6e": {
+          "etat": "fragile",
+          "pense": "Je l'ai… mais si je me trompe devant tout le monde ?",
+          "fait": "Garde la main baissée."
+        },
+        "nathan-6e": {
+          "etat": "engage",
+          "pense": "Moi ! Moi ! Je sais !",
+          "fait": "Répond avant la fin de la question."
+        },
+        "lucas-5e": {
+          "etat": "decroche",
+          "pense": "Les mêmes répondent, comme d'habitude.",
+          "fait": "Ne dit rien, alors qu'il avait la bonne réponse."
+        },
+        "leo-5e": {
+          "etat": "engage",
+          "pense": "Ça, je peux le dire !",
+          "fait": "Donne à l'oral l'analyse la plus fine de la classe."
+        },
+        "hugo-4e": {
+          "etat": "engage",
+          "pense": "Je vais leur expliquer ce que c'est, une boucle.",
+          "fait": "Explique la boucle ; la classe l'écoute."
+        },
+        "maelys-4e": {
+          "etat": "fragile",
+          "pense": "Tout le monde parle en même temps. Je ne sais pas quand c'est mon tour.",
+          "fait": "Ne prend pas la parole."
+        },
+        "clara-3e": {
+          "etat": "engage",
+          "pense": "Ah, une structure par couches : ça, je comprends.",
+          "fait": "Complète Léo avec un vocabulaire précis."
+        },
+        "jade-3e": {
+          "etat": "fragile",
+          "pense": "Ils ont tous trouvé… moi, je n'ai rien.",
+          "fait": "Recopie les réponses des autres."
+        }
+      },
+      "interactions": [
+        {
+          "de": "nathan-6e",
+          "vers": "maelys-4e",
+          "type": "coupe la parole",
+          "texte": "Nathan répond avant tout le monde : Maëlys renonce à intervenir."
+        },
+        {
+          "de": "clara-3e",
+          "vers": "leo-5e",
+          "type": "coopère",
+          "texte": "Clara reprend l'idée de Léo et lui donne le mot juste : « superposition »."
+        }
+      ]
+    },
+    {
+      "titre": "Création en groupes",
+      "activite": "Création numérique",
+      "modalite": "Groupes de 4, sur tablette",
+      "duree": "22 min",
+      "consigne": "« Superposez des boucles pour créer votre morceau. Organisez-vous. »",
+      "reactions": {
+        "ines-6e": {
+          "etat": "fragile",
+          "pense": "On n'a pas de critère… c'est quoi, un bon morceau ?",
+          "fait": "Demande trois fois ce qu'il faudra rendre."
+        },
+        "nathan-6e": {
+          "etat": "fragile",
+          "pense": "Je veux faire le rythme !",
+          "fait": "Tape sur la table ; Clara lui demande d'arrêter."
+        },
+        "lucas-5e": {
+          "etat": "decroche",
+          "pense": "Faites comme vous voulez.",
+          "fait": "Regarde la tablette par-dessus l'épaule de Clara."
+        },
+        "leo-5e": {
+          "etat": "engage",
+          "pense": "Et si on faisait entrer la nappe en premier, comme dans l'extrait ?",
+          "fait": "Propose l'ordre d'entrée des couches."
+        },
+        "hugo-4e": {
+          "etat": "engage",
+          "pense": "Enfin un truc que je sais faire.",
+          "fait": "Montre aux autres comment caler les boucles sur la grille."
+        },
+        "maelys-4e": {
+          "etat": "decroche",
+          "pense": "Quatre groupes avec du son en même temps. C'est trop fort.",
+          "fait": "Met les mains sur les oreilles, puis son casque, et sort de l'activité."
+        },
+        "clara-3e": {
+          "etat": "engage",
+          "pense": "Laisse, je fais l'arrangement, ça ira plus vite.",
+          "fait": "Prend la tablette et décide de tout."
+        },
+        "jade-3e": {
+          "etat": "decroche",
+          "pense": "C'est bien son idée, on fait comme ça.",
+          "fait": "Laisse faire ; sa proposition pour la fin disparaît."
+        }
+      },
+      "interactions": [
+        {
+          "de": "clara-3e",
+          "vers": "jade-3e",
+          "type": "prend la place",
+          "texte": "Clara écarte l'idée de Jade sans l'essayer ; Jade cède aussitôt."
+        },
+        {
+          "de": "clara-3e",
+          "vers": "nathan-6e",
+          "type": "recadre",
+          "texte": "« Arrête de taper ! » : Nathan se tait puis décroche."
+        },
+        {
+          "de": "hugo-4e",
+          "vers": "ines-6e",
+          "type": "aide",
+          "texte": "Hugo montre à Inès comment placer une boucle : elle se détend."
+        },
+        {
+          "de": "leo-5e",
+          "vers": "hugo-4e",
+          "type": "coopère",
+          "texte": "Léo propose l'ordre des couches, Hugo le réalise : le binôme le plus productif."
+        }
+      ]
+    },
+    {
+      "titre": "Présentation et évaluation",
+      "activite": "Restitution",
+      "modalite": "Chaque groupe devant la classe",
+      "duree": "15 min",
+      "consigne": "« Chaque groupe présente son morceau et explique ses choix. C'est noté. »",
+      "reactions": {
+        "ines-6e": {
+          "etat": "decroche",
+          "pense": "Pourvu qu'on ne me demande pas de parler…",
+          "fait": "Baisse les yeux ; ne dit pas un mot."
+        },
+        "nathan-6e": {
+          "etat": "engage",
+          "pense": "C'est notre rythme !",
+          "fait": "Lance la boucle trop tôt, avant le signal."
+        },
+        "lucas-5e": {
+          "etat": "fragile",
+          "pense": "Ça compte pour la note, ça ?",
+          "fait": "Se tient en retrait, derrière le groupe."
+        },
+        "leo-5e": {
+          "etat": "engage",
+          "pense": "Je peux expliquer pourquoi la nappe entre en premier.",
+          "fait": "Explique clairement les choix du groupe."
+        },
+        "hugo-4e": {
+          "etat": "engage",
+          "pense": "Attendez la fin, c'est là que ça monte.",
+          "fait": "Présente fièrement le passage qu'il a construit."
+        },
+        "maelys-4e": {
+          "etat": "fragile",
+          "pense": "On passe quand ? Ce n'était pas dans l'ordre prévu.",
+          "fait": "Se raidit quand l'ordre de passage change."
+        },
+        "clara-3e": {
+          "etat": "engage",
+          "pense": "Je vais tout présenter, ce sera plus clair.",
+          "fait": "Présente seule le travail du groupe."
+        },
+        "jade-3e": {
+          "etat": "fragile",
+          "pense": "La fin, c'était mon idée… mais personne ne le sait.",
+          "fait": "Sourit, ne dit rien."
+        }
+      },
+      "interactions": [
+        {
+          "de": "clara-3e",
+          "vers": "lucas-5e",
+          "type": "invisibilise",
+          "texte": "Clara présente seule : les contributions de Lucas et de Jade n'apparaissent pas dans l'évaluation."
+        }
+      ]
+    }
+  ],
+  "frictions": [
+    {
+      "titre": "Écouter et écrire en même temps",
+      "etape": "Étape 1",
+      "touche": [
+        "nathan-6e",
+        "leo-5e",
+        "jade-3e"
+      ],
+      "pourquoi": "Quatre minutes d'écoute avec écriture simultanée : la mémoire de travail sature (Jade), l'écrit freine (Léo), l'attente sans geste fait décrocher (Nathan).",
+      "compromis": "Trois écoutes courtes, une seule chose à repérer à chaque fois, signalée par un geste ; l'écriture vient après la musique.",
+      "acces": "Chaque élève lève la main à l'entrée de la couche demandée.",
+      "apprentissage": "Sur un nouvel extrait, l'élève remet dans l'ordre les couches entendues (étiquettes ou oral).",
+      "cps": "C2.2 Gérer ses impulsions (Nathan)"
+    },
+    {
+      "titre": "Une mise en commun qui ne fait parler que les rapides",
+      "etape": "Étape 2",
+      "touche": [
+        "lucas-5e",
+        "ines-6e",
+        "maelys-4e",
+        "jade-3e"
+      ],
+      "pourquoi": "L'oral spontané mesure qui ose répondre vite, pas qui a compris.",
+      "compromis": "Réponse simultanée sur ardoise ou cartes, puis tour de parole annoncé.",
+      "acces": "Chaque élève montre une réponse.",
+      "apprentissage": "Proportion de réponses justes, y compris chez les élèves discrets.",
+      "cps": "S1.1 Communiquer de façon efficace (Maëlys) · C1.5 S'auto-évaluer positivement (Inès)"
+    },
+    {
+      "titre": "« Organisez-vous » : une seule élève décide",
+      "etape": "Étapes 3 et 4",
+      "touche": [
+        "clara-3e",
+        "jade-3e",
+        "lucas-5e",
+        "nathan-6e"
+      ],
+      "pourquoi": "Sans rôles ni critère, l'élève experte prend tout en main et les autres s'effacent ; leurs contributions deviennent invisibles à l'évaluation.",
+      "compromis": "Rôles écrits qui tournent (arrangeur, rythmicien, structure, porte-parole), critère de réussite affiché, chaque membre présente un élément.",
+      "acces": "Chaque membre a une contribution identifiable dans le morceau.",
+      "apprentissage": "Chacun justifie un choix musical précis lors de la présentation.",
+      "cps": "S2.1 S'affirmer (Jade) · S1.2 Communiquer avec empathie (Clara)"
+    },
+    {
+      "titre": "Le bruit de quatre groupes dans une même salle",
+      "etape": "Étape 3",
+      "touche": [
+        "maelys-4e"
+      ],
+      "pourquoi": "Le volume cumulé submerge Maëlys, qui sort de l'activité.",
+      "compromis": "Un casque par tablette, ou un groupe dans un espace plus calme ; prévenir à l'avance.",
+      "acces": "Maëlys reste dans l'activité jusqu'au bout.",
+      "apprentissage": "Elle contribue à la structure du morceau de son groupe.",
+      "cps": "E1.2 Identifier ses émotions (Maëlys)"
+    },
+    {
+      "titre": "Une évaluation notée devant la classe, sans préparation",
+      "etape": "Étape 4",
+      "touche": [
+        "ines-6e",
+        "maelys-4e"
+      ],
+      "pourquoi": "Passage imprévu et noté : le trac d'Inès la réduit au silence ; le changement d'ordre déstabilise Maëlys.",
+      "compromis": "Ordre de passage affiché à l'avance, une répétition en groupe avant, évaluation sur un critère musical annoncé.",
+      "acces": "Chaque élève prend part à la présentation.",
+      "apprentissage": "Le critère musical (ordre des couches, montée finale) est atteint et expliqué.",
+      "cps": "E2.3 Gérer son stress (Inès)"
+    }
+  ],
+  "forces": [
+    "La création numérique engage Hugo, d'habitude en retrait : à garder.",
+    "La mise en commun valorise l'oral de Léo : sa meilleure analyse n'aurait pas existé à l'écrit.",
+    "Le binôme Léo et Hugo est très productif : l'un a l'idée, l'autre la réalise.",
+    "Maëlys rend la liste d'écoute la plus précise de la classe quand la tâche est structurée."
+  ]
+}

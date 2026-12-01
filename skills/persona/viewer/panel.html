@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le panel · Persona</title>
+<style>
+  :root{
+    --ink:#1d2330; --muted:#5b6475; --line:#dfe3ea; --bg:#f4f6f9; --card:#ffffff;
+    --l6:#cfeee0; --l6i:#1f6b4c;   /* 6e menthe */
+    --l5:#d6e9f8; --l5i:#1f5a86;   /* 5e bleu ciel */
+    --l4:#fbe1cc; --l4i:#8a4a17;   /* 4e abricot */
+    --l3:#e6dcf5; --l3i:#5b3a8c;   /* 3e lavande */
+    --ok:#2f7d55; --off:#b04434;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+  header{max-width:1100px;margin:0 auto;padding:40px 24px 8px}
+  h1{font-size:2rem;margin:0 0 6px;letter-spacing:-.01em}
+  .lead{color:var(--muted);margin:0 0 20px;max-width:70ch}
+  .warn{display:inline-block;font-size:.85rem;color:var(--muted);border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 10px}
+  /* trombinoscope */
+  .trombi{max-width:1100px;margin:24px auto 8px;padding:0 24px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
+  .trombi a{display:block;text-align:center;text-decoration:none;color:var(--ink);font-weight:600;font-size:.9rem}
+  .trombi img{width:100%;aspect-ratio:1;border-radius:50%;display:block;margin-bottom:6px;transition:transform .15s}
+  .trombi a:hover img{transform:translateY(-3px)}
+  .ph{display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--lv);color:var(--lvi);font-weight:700;aspect-ratio:1;font-size:2.4rem}
+  .p-top .ph{width:220px;height:220px;font-size:4rem}
+  .trombi small{display:block;color:var(--muted);font-weight:400}
+  .filters{max-width:1100px;margin:16px auto 0;padding:0 24px;display:flex;gap:8px;flex-wrap:wrap}
+  .filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:.9rem;cursor:pointer;color:var(--ink)}
+  .filters button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  main{max-width:1100px;margin:0 auto;padding:16px 24px 60px}
+  /* fiche */
+  .p{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:24px 0;overflow:hidden;scroll-margin-top:16px}
+  .p-top{display:grid;grid-template-columns:220px 1fr;gap:28px;padding:28px;border-top:8px solid var(--lv)}
+  .p-top img{width:220px;height:220px;border-radius:50%;object-fit:cover}
+  .name{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .name h2{margin:0;font-size:1.7rem}
+  .badge{font-size:.8rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--lv);color:var(--lvi)}
+  .badge.need{background:#eef0f4;color:var(--ink)}
+  blockquote{margin:10px 0 12px;font-size:1.25rem;font-style:italic;color:var(--lvi)}
+  .bref{margin:0 0 12px;max-width:70ch}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chips span{font-size:.82rem;border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--muted)}
+  .says{margin:12px 0 0;padding:0;list-style:none;color:var(--muted);font-size:.92rem}
+  .says li::before{content:"💬 "}
+  .p-body{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+  .col{padding:20px 28px}
+  .col + .col{border-left:1px solid var(--line)}
+  .col h3{margin:0 0 8px;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+  .col.ok h3{color:var(--ok)} .col.off h3{color:var(--off)}
+  .col ul{margin:0;padding-left:18px}
+  .col li{margin:4px 0}
+  .p-foot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);background:#fafbfc}
+  .p-foot div{padding:16px 28px;font-size:.9rem}
+  .p-foot div + div{border-left:1px solid var(--line)}
+  .p-foot b{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:4px}
+  .indic{padding:14px 28px;border-top:1px solid var(--line);font-size:.92rem}
+  .indic b{color:var(--lvi)}
+  .gaps{background:#fff;border:1px dashed var(--line);border-radius:16px;padding:20px 28px;color:var(--muted)}
+  .gaps h2{font-size:1.1rem;color:var(--ink);margin:0 0 8px}
+  [data-n="6e"]{--lv:var(--l6);--lvi:var(--l6i)} [data-n="5e"]{--lv:var(--l5);--lvi:var(--l5i)}
+  [data-n="4e"]{--lv:var(--l4);--lvi:var(--l4i)} [data-n="3e"]{--lv:var(--l3);--lvi:var(--l3i)}
+  @media (max-width:860px){
+    .trombi{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .p-top .ph{width:160px;height:160px}
+    .p-top{grid-template-columns:1fr}
+    .p-top img{width:160px;height:160px}
+    .p-body,.p-foot{grid-template-columns:1fr}
+    .col + .col,.p-foot div + div{border-left:0;border-top:1px solid var(--line)}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Le panel : dix-neuf élèves fictifs</h1>
+  <p class="lead">Éducation musicale, de la 6e à la 3e. Quatre ou cinq personas par niveau, neuf filles et dix garçons. Chacun est décrit par des situations : ce qui le fait réussir, ce qui le fait décrocher, et l'indicateur qui montre s'il a appris.</p>
+  <span class="warn">Personas fictifs et composites : aucun ne correspond à un élève réel.</span>
+</header>
+
+<nav class="trombi" id="trombi"></nav>
+<div class="filters" id="filters"></div>
+<main id="main"></main>
+
+<script>
+const IDS = ["ines-6e","nathan-6e","yara-6e","tom-6e","zoe-6e","lucas-5e","leo-5e","theo-5e","bastien-5e","manon-5e","hugo-4e","maelys-4e","lina-4e","gabriel-4e","ilyes-4e","clara-3e","jade-3e","noe-3e","sarah-3e"];
+const BASE = "../panel/";
+
+function parse(md){
+  const fm = {}; let body = md;
+  const m = md.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (m){
+    body = md.slice(m[0].length);
+    m[1].split(/\r?\n/).forEach(l=>{
+      const i=l.indexOf(":"); if(i<0) return;
+      let v=l.slice(i+1).trim();
+      if(v.startsWith("[")) v=v.slice(1,-1).split(",").map(s=>s.trim());
+      fm[l.slice(0,i).trim()]=v;
+    });
+  }
+  const title = (body.match(/^# (.+)$/m)||[])[1]||"";
+  const quote = (title.match(/«\s*(.+?)\s*»/)||[])[1]||"";
+  const sec = {};
+  body.split(/^## /m).slice(1).forEach(b=>{
+    const nl=b.indexOf("\n"); sec[b.slice(0,nl).trim()] = b.slice(nl+1).trim();
+  });
+  const bullets = t => (t||"").split(/\r?\n/).filter(l=>/^\s*-\s/.test(l)).map(l=>l.replace(/^\s*-\s*/,""));
+  const md2 = s => s.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>");
+  const situ = bullets(sec["Situations"]);
+  const pick = re => situ.filter(s=>re.test(s)).map(s=>md2(s.replace(re,"")).replace(/^\s*/,""));
+  const fsec = sec[Object.keys(sec).find(k=>k.startsWith("Forces"))];
+  const fb = bullets(fsec);
+  const getF = key => (fb.find(l=>l.includes(`**${key}**`))||"").replace(/\*\*.+?\*\*\s*:\s*/,"");
+  const voix = bullets(sec["Voix et exposition"]).find(l=>l.startsWith("Exposition"))||"";
+  return {
+    fm, quote,
+    bref: sec["En bref"]||"",
+    says: bullets(sec["Ce qu'on l'entend dire"]).filter(s=>!s.includes(quote)),
+    besoin: (sec["Besoin particulier"]||"").replace(/\.\s*$/,""),
+    reussit: pick(/^\*\*Réussit si\*\*\s*/),
+    decroche: pick(/^\*\*Décroche quand\*\*\s*/),
+    indic: md2((situ.find(s=>s.includes("Indicateur"))||"").replace(/^\*\*Indicateur à suivre\*\*\s*:\s*/,"")),
+    forces: getF("Forces"), accroche: getF("Accroche"), fait: getF("Fait décrocher"),
+    voix: voix.replace(/^Exposition\s*:\s*/,""),
+    appli: bullets(sec["Mode appli et site"]).slice(1)
+  };
+}
+function ph(img,name){const d=document.createElement("div");d.className="ph";d.textContent=name[0];d.title="Portrait à générer";img.replaceWith(d);}
+
+function card(id,p){
+  const n=p.fm.niveau, need = p.besoin.startsWith("Aucun.") ? "" : `<span class="badge need">${p.besoin.split(".")[0]}</span>`;
+  return `<article class="p" id="${id}" data-n="${n}">
+    <div class="p-top">
+      <img src="${BASE}images/${id}.png" alt="Portrait illustré de ${p.fm.prenom}" onerror="ph(this,'${p.fm.prenom}')">
+      <div>
+        <div class="name"><h2>${p.fm.prenom}</h2><span class="badge">${n}</span>${need}</div>
+        <blockquote>« ${p.quote} »</blockquote>
+        <p class="bref">${p.bref}</p>
+        <div class="chips">${(p.fm.saillances||[]).map(s=>`<span>${s}</span>`).join("")}</div>
+        <ul class="says">${p.says.map(s=>`<li>${s}</li>`).join("")}</ul>
+      </div>
+    </div>
+    <div class="p-body">
+      <div class="col ok"><h3>Réussit si</h3><ul>${p.reussit.map(s=>`<li>${s}</li>`).join("")}</ul></div>
+      <div class="col off"><h3>Décroche quand</h3><ul>${p.decroche.map(s=>`<li>${s}</li>`).join("")}</ul></div>
+    </div>
+    <div class="indic"><b>Indicateur à suivre :</b> ${p.indic}</div>
+    <div class="p-foot">
+      <div><b>Forces</b>${p.forces}</div>
+      <div><b>Voix et exposition</b>${p.voix}</div>
+      <div><b>Dans une appli ou un site</b>${p.appli.join(" ")}</div>
+    </div>
+  </article>`;
+}
+
+(async()=>{
+  const data = await Promise.all(IDS.map(id=>fetch(BASE+id+".md").then(r=>r.text()).then(parse)));
+  document.getElementById("trombi").innerHTML = IDS.map((id,i)=>
+    `<a href="#${id}" data-n="${data[i].fm.niveau}"><img src="${BASE}images/${id}.png" alt="" onerror="ph(this,'${data[i].fm.prenom}')"><span>${data[i].fm.prenom}</span><small>${data[i].fm.niveau}</small></a>`).join("");
+  const main=document.getElementById("main");
+  main.innerHTML = IDS.map((id,i)=>card(id,data[i])).join("") +
+    `<section class="gaps"><h2>Ce que le panel ne couvre pas encore</h2>Handicap moteur (fauteuil, accès aux instruments) ; trouble visuel (partitions et supports projetés) ; trouble de l'humeur ou TOC ; grande difficulté scolaire globale sans trouble identifié.</section>`;
+  const levels=["Tous","6e","5e","4e","3e"], f=document.getElementById("filters");
+  f.innerHTML = levels.map((l,i)=>`<button aria-pressed="${i===0}">${l}</button>`).join("");
+  f.addEventListener("click",e=>{
+    const b=e.target.closest("button"); if(!b) return;
+    f.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+    main.querySelectorAll(".p").forEach(a=>a.hidden = b.textContent!=="Tous" && a.dataset.n!==b.textContent);
+  });
+})();
+</script>
+</body>
+</html>
