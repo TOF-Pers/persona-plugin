@@ -25,7 +25,7 @@ Pour voir le panel : `skills/persona/panel/README.md`, ou la page `skills/person
 Dans Claude Code :
 
 ```
-/plugin marketplace add <adresse du dépôt GitHub>
+/plugin marketplace add TOF-Pers/persona-plugin
 /plugin install persona@persona
 ```
 
