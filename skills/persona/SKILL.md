@@ -18,7 +18,7 @@ Le panel joue les élèves. Il ne juge pas la séquence : il la **vit**, étape 
 | `scripts/build_viewer.py` | Transforme le JSON en page HTML autonome, à côté du JSON. |
 | `references/modele-sequence.md` | Le format de séquence le plus confortable pour une relecture. |
 | `exemples/` | Une séquence d'exemple et sa relecture (`exemple-techno-3e.json`). |
-| `viewer/panel.html` | Présentation du panel (à ouvrir via le serveur local). |
+| `viewer/panel.html` | Présentation du panel : s'ouvre par double-clic. |
 
 ## Règles qui ne se discutent pas
 
@@ -86,8 +86,9 @@ Rester crédible : une séance bien construite a beaucoup d'élèves engagés. N
 Lire `references/sorties.md`, puis :
 
 1. **Fenêtre** : écrire le JSON dans le dossier `relectures-personas/` du répertoire de travail (le créer au besoin), sous le nom `<AAAA-MM-JJ>-<slug>.json`, puis lancer
-   `python "<dossier de ce skill>/scripts/build_viewer.py" relectures-personas/<fichier>.json`.
-   Le script écrit la page `.html` à côté du JSON ; elle s'ouvre par double-clic. Ne jamais écrire dans le dossier du skill : il peut être remplacé à chaque mise à jour.
+   `python "<dossier de ce skill>/scripts/build_viewer.py" relectures-personas/<fichier>.json`
+   où `<dossier de ce skill>` est le dossier qui contient ce SKILL.md (sous Windows, essayer `py` si `python` est introuvable ; sans Python, donner la relecture dans la conversation seulement).
+   Le script écrit la page `.html` à côté du JSON, portraits compris : elle s'ouvre par double-clic et peut être envoyée telle quelle. Ne jamais écrire dans le dossier du skill : il peut être remplacé à chaque mise à jour.
 2. **Réponse dans la conversation** : les personas retenus, les frictions prioritaires en quelques lignes, les remarques éventuelles et le chemin complet de la page.
 3. **Fichier de la séquence** : s'il s'agit d'un fichier texte ou Markdown, proposer d'y écrire la section « Relecture personas » et, s'il a un en-tête YAML, de renseigner `relecture_personas:` (date du jour). **Écrire seulement après le oui** : la séquence appartient à l'enseignant. Remplacer le contenu de la section s'il existe déjà, ne rien toucher d'autre. Sinon (diaporama, document, texte collé), donner la section dans la conversation.
 

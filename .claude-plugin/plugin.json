@@ -1,6 +1,6 @@
 {
   "name": "persona",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Fait relire une séquence d'éducation musicale (collège) ou un projet d'appli par 19 élèves fictifs fondés sur des modèles validés et les compétences psychosociales : frictions, compromis, indicateurs, et une page de visualisation.",
   "author": {
     "name": "TOF-Pers"

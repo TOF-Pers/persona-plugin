@@ -124,6 +124,11 @@
     <h2>Ce qui marche déjà</h2>
     <ul class="strengths" id="strengths"></ul>
   </section>
+
+  <section id="remarques-sec" hidden>
+    <h2>Remarques sur la séquence</h2>
+    <ul class="strengths" id="remarques"></ul>
+  </section>
 </div>
 
 <script id="data" type="application/json">
@@ -567,6 +572,7 @@ $('#synth').innerHTML = D.frictions.map((f,i)=>`
   </div>`).join('');
 
 $('#strengths').innerHTML = D.forces.map(s=>`<li>${esc(s)}</li>`).join('');
+if ((D.remarques||[]).length){ $('#remarques').innerHTML = D.remarques.map(s=>`<li>${esc(s)}</li>`).join(''); $('#remarques-sec').hidden = false; }
 show(0);
 </script>
 </body>

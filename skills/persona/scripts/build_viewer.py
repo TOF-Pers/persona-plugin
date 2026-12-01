@@ -1,9 +1,12 @@
 """Construit la fenêtre de relecture à partir d'un JSON.
 
-Usage : python scripts/build_viewer.py viewer/relectures/<fichier>.json
+Usage : python <dossier du skill>/scripts/build_viewer.py <dossier>/<fichier>.json
+        (sous Windows, « py » à la place de « python » si besoin)
 Écrit <fichier>.html à côté du JSON, en reprenant le gabarit viewer/index.html.
-La page est autonome (données intégrées) : elle s'ouvre par double-clic.
+La page est autonome : données et portraits (miniatures) sont intégrés, elle
+s'ouvre par double-clic et peut être déplacée ou envoyée telle quelle.
 """
+import base64
 import json
 import os
 import re
@@ -22,6 +25,14 @@ def fiche(pid):
     text = open(path, encoding="utf-8").read()
     get = lambda k: (re.search(rf"^{k}:\s*(.+)$", text, re.M) or [None, ""])[1].strip()
     return {"prenom": get("prenom"), "niveau": get("niveau")}
+
+
+def portrait(pid):
+    """Miniature du portrait en data URI (vide si aucune image)."""
+    for p in (os.path.join(PANEL, "images", "mini", pid + ".png"), os.path.join(PANEL, "images", pid + ".png")):
+        if os.path.exists(p):
+            return "data:image/png;base64," + base64.b64encode(open(p, "rb").read()).decode("ascii")
+    return ""
 
 
 def check(d):
@@ -52,13 +63,11 @@ def main():
     src = os.path.abspath(sys.argv[1])
     d = json.load(open(src, encoding="utf-8"))
     check(d)
-    out_dir = os.path.dirname(src)
-    img_rel = os.path.relpath(os.path.join(PANEL, "images"), out_dir).replace("\\", "/")
     view = dict(d)
     view["personas"] = {}
     for pid in d["personas"]:
         info = fiche(pid)
-        info["img"] = f"{img_rel}/{pid}.png"
+        info["img"] = portrait(pid)
         view["personas"][pid] = info
     tpl = open(TEMPLATE, encoding="utf-8").read()
     data = json.dumps(view, ensure_ascii=False, indent=1).replace("</", "<\\/")

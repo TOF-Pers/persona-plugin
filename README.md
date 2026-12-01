@@ -18,7 +18,7 @@ Il relit aussi un **projet d'appli ou de site** : chaque élève fait le parcour
 
 Chaque fiche décrit l'élève par des **situations** (« réussit si… », « décroche quand… ») plutôt que par des étiquettes, avec des forces pour chacun. Les profils s'appuient sur des modèles validés : Big Five, théorie de l'autodétermination, sentiment d'efficacité personnelle, attentes-valeur, charge cognitive, fonctions exécutives. Les styles d'apprentissage VAK, le MBTI et les intelligences multiples sont volontairement écartés.
 
-Pour voir le panel : `skills/persona/panel/README.md`, ou la page `skills/persona/viewer/panel.html` servie par un petit serveur local (`python -m http.server` dans `skills/persona`, puis `http://localhost:8000/viewer/panel.html`).
+Pour voir le panel : ouvrez `skills/persona/viewer/panel.html` par double-clic, ou lisez `skills/persona/panel/README.md`.
 
 ## Installer
 
@@ -31,7 +31,7 @@ Dans Claude Code :
 
 Pour l'utiliser sans plugin, copiez le dossier `skills/persona` dans `~/.claude/skills/` (ou dans `.claude/skills/` d'un projet).
 
-Prérequis : Python 3 pour générer la page de visualisation (aucune bibliothèque à installer).
+Prérequis : Python 3 pour générer la page de visualisation (aucune bibliothèque à installer). Sans Python, la relecture est donnée dans la conversation. Les pages produites contiennent les portraits : on peut les déplacer ou les envoyer telles quelles.
 
 ## Utiliser
 

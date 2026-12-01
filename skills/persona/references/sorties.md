@@ -41,7 +41,8 @@ Fichier : `relectures-personas/<AAAA-MM-JJ>-<slug>.json`, dans le répertoire de
       "cps": "C2.2 Gérer ses impulsions (Nathan)"
     }
   ],
-  "forces": ["…"]
+  "forces": ["…"],
+  "remarques": ["La séance 1 totalise 45 min pour 55 prévues."]
 }
 ```
 
@@ -54,6 +55,7 @@ Règles :
 - `etape` d'une friction : « Étape 3 » si une seule séance est relue, « S2 · étape 5 » sinon ; plusieurs étapes : « Étapes 3 et 4 ».
 - `classe` : niveau, durée de la séance et matière (« 3e · 55 min · éducation musicale »). `source` : chemin du fichier de séquence, ou « texte collé ».
 - `mode` : `sequence` ou `appli`. En mode appli, `activite` décrit l'action à l'écran, `modalite` l'appareil et le contexte (par exemple « smartphone, seul, à la maison »).
+- `remarques` est facultatif (liste vide ou absente si rien à signaler).
 - Les textes sont du texte brut : pas de Markdown ni de HTML.
 
 ## 2. Section « Relecture personas »
